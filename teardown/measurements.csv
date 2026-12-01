@@ -1,0 +1,33 @@
+part_id,feature,value_mm,kind,photo_refs,notes
+01-driven-support-sleeve-assembly,Sleeve (drum) overall length,73.22,measured,IMG_0512;IMG_0515,"Recorded as ""73.22 long""; read as body length excluding axle pins (pin-to-pin is logged separately)"
+01-driven-support-sleeve-assembly,Drum outer diameter,16.65,measured,IMG_0512;IMG_0515,
+01-driven-support-sleeve-assembly,Axle pin diameter (bearing seat),3.05,measured,IMG_0514;IMG_0516,Bearings sit on these pins
+01-driven-support-sleeve-assembly,Overall length across axle pins (tip to tip),80.43,measured,IMG_0515,From the top of the pin on one end to the pin on the other end
+01-driven-support-sleeve-assembly,Pin protrusion per end,3.61,derived,,"(80.43 - 73.22) / 2, assumes both pins stick out equally; not measured"
+01-driven-support-sleeve-assembly,Bearing outer diameter,8.00,measured,IMG_0512,Two identical bearings (one per pin)
+01-driven-support-sleeve-assembly,Bearing bore (inner diameter),2.94,measured,IMG_0512,"Reads 0.11 smaller than the 3.05 pin; small-bore caliper readings usually read low, so true bore is likely 3.00"
+01-driven-support-sleeve-assembly,Bearing width (thickness),3.99,measured,IMG_0512,Matches standard 693 bearing (3 x 8 x 4 mm)
+01-driven-support-sleeve-assembly,Sleeve slot opening (ruler position from housing wall),4.6 to 13.1,measured,IMG_0529,"The author's ruler reading, read from photo at about 48 px/mm. Ruler zero at the housing wall, accurate to about +/-0.5"
+01-driven-support-sleeve-assembly,Sleeve slot center (from housing wall),8.8,measured,IMG_0529,Centre rib of slot and bearing center both at about 8.8 on the ruler
+01-driven-support-sleeve-assembly,Active support shaft slot opening (ruler position from housing wall),187.6 to 197.0,measured,IMG_0523,"Same ruler setup, read from photo at about 43 px/mm, +/-0.5"
+01-driven-support-sleeve-assembly,Active support shaft slot center (from housing wall),192.3,measured,IMG_0523,"Centre rib about 192.2, bearing center about 192.6"
+01-driven-support-sleeve-assembly,Slot spacing: sleeve to active support shaft (center to center),183.5,derived,IMG_0529;IMG_0523,192.3 - 8.8. Replaces earlier ~181 photo estimate (2026-11-25)
+02-active-support-shaft-assembly,Gear tooth width at base,0.82,measured,IMG_0550;IMG_0551,Typed in, not photographed
+02-active-support-shaft-assembly,Plain roller length including end bearing,30.4,measured,IMG_0535;IMG_0536;IMG_0537,Caliper photo; display cut off after 30.4 so 2nd decimal unknown. Jaws on roller's inner flange and outer face of the bearing
+02-active-support-shaft-assembly,Plain roller body length (excluding bearing),25.03,measured,IMG_0538;IMG_0539;IMG_0540,Caliper photo. Jaws on inner flange and roller end face beside the bearing
+02-active-support-shaft-assembly,Exposed hex shaft between gear and plain roller (outside jaws),16.54,measured,IMG_0541;IMG_0542,Caliper photo. Span from gear face to plain roller's inner flange
+02-active-support-shaft-assembly,Gap between gear and plain roller (inside jaws),18.62,measured,IMG_0543;IMG_0544,"Caliper photo, inside (upper) jaws. Differs from 16.54 by 2.08; exact contact points to confirm with the author"
+02-active-support-shaft-assembly,Gear thickness (face width),3.51,measured,IMG_0545;IMG_0547,Caliper photo. Jaws across the gear teeth
+02-active-support-shaft-assembly,Gear roller length including gear,29.63,measured,IMG_0546;IMG_0548,Caliper photo. Jaws from top of gear to the far end of the gear-side roller
+02-active-support-shaft-assembly,Gear root diameter (across the gear between teeth),14.43,measured,IMG_0549,"The author: measured centered side to side of the gear, between teeth (2026-11-25)"
+02-active-support-shaft-assembly,Depth of plastic wall at the far right side of the bay,37.5,measured,IMG_0533;IMG_0534,"The author's upright ruler reading, read from photos: wall top meets ruler at about 37 (IMG_0534) and 38 (IMG_0533); +/-1 because the ruler is photographed at an angle. Replaces a 15.33 entry that came from a typo"
+02-active-support-shaft-assembly,Gear outside diameter (30T black gear),15.86,measured,,"The author re-measured 2026-11-27 18:30 UTC: 15.86. CORRECTED: earlier logged 16.44 here, which was the orange 32T gear's OD"
+02-active-support-shaft-assembly,Gear module from OD (15.86 / (30+2)),0.496,derived,,Module 0.5. CORRECTED 2026-11-27 (was 0.514 from the swapped 16.44). Root 14.43 reads above the standard 13.75; caliper may not reach the true root
+03-feeder-drive-gear,Orange spur gear outside diameter,16.44,measured,mating-gear-od,The author re-measured 2026-11-27: 16.44 with 32 teeth. CORRECTED: earlier logged 15.29 from the mating-gear-od photo; that reading's feature is unclear
+03-feeder-drive-gear,Motor-driven gear outside diameter,13,measured,motor-driven-gear,"2026-11-27: '13mm outer diameter' (typed, no decimals). Different stage of the feeder gear train from the 15.29 gear"
+03-feeder-drive-gear,"Worm on the motor shaft, outside diameter",5.98,measured,motor-shaft-worm,"2026-11-27. Photo shows a worm (helical thread), not a spur pinion"
+03-feeder-drive-gear,Worm length,15.47,measured,worm-length,2026-11-27
+03-feeder-drive-gear,Worm thread pitch (rough),~1.9,derived,worm-length,"15.47 / ~8 turns counted from the photo; turn count is a photo read, so treat as rough"
+03-feeder-drive-gear,Feeder motor shaft diameter,2.05,measured,motor-shaft,2026-11-27
+03-feeder-drive-gear,Orange spur gear module from OD (16.44 / (32+2)),0.484,derived,mating-gear-od,Module 0.5 (molded tips run slightly small). CORRECTED 2026-11-27 (was 0.450 from 15.29). Conflict with the black gear resolved: both module 0.5
+03-feeder-drive-gear,"Center distance, orange 32T to black 30T (calc)",15.5,derived,,"0.5 x (32+30) / 2, standard module 0.5 mesh"

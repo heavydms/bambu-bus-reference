@@ -20,11 +20,15 @@ device identifiers), plus the frame parser in [`firmware/bus_parse/bus_parse.ino
 | `tools/rawcap_unoq.sh` | sigrok capture loop for an FX2 logic analyzer on a small Linux host (8 MS/s, `.sr` chunks) |
 | `tools/mkfigs.py` | Renders the figures from decoded captures |
 | `tools/build_page.py` | Builds a standalone HTML page from this README (needs pandoc) |
+| [`teardown/`](teardown/README.md) | AMS 2 Pro teardown: part notes, measurements, photos, and the feeder board 9-pin connector pinout with meter logs and logic-analyzer captures |
+| `tools/mkfigs_teardown.py` | Renders the teardown figures from the feeder board captures |
+| `tools/bench/` | Bench scripts for the teardown: meter logging through RustyMeter's agent socket, per-pin sweeps, powered recordings, analyzer channel check |
 
-Raw captures are not included: they contain the AMS's ASCII device ID and certificate bytes.
+Raw bus captures are not included: they contain the AMS's ASCII device ID and certificate bytes. The teardown's
+feeder board captures are included: they carry only supply levels, LED PWM, the filament sensor and the motor.
 
-**License.** Code (`firmware/`, `tools/`) is GPL-3.0 ([LICENSE](LICENSE)). This README, the figures and the
-chart (`README.md`, `img/`, `charts/`) are CC BY 4.0 ([LICENSE-docs](LICENSE-docs)): reuse them freely, crediting
+**License.** Code (`firmware/`, `tools/`) is GPL-3.0 ([LICENSE](LICENSE)). This README, the figures, the
+chart and the teardown notes, photos and data (`README.md`, `img/`, `charts/`, `teardown/`) are CC BY 4.0 ([LICENSE-docs](LICENSE-docs)): reuse them freely, crediting
 "bambu-bus-reference by heavydms" with a link here. The frame parser in `bus_parse.ino` is ported from
 [Bambu-Research-Group/Bambu-Bus](https://github.com/Bambu-Research-Group/Bambu-Bus) AMCU-v2 (GPL-3.0) and
 modified; see [NOTICE](NOTICE).

@@ -1,0 +1,44 @@
+time,pins,mode,value,unit,overload,spread,note
+2026-11-28T23:58:17,1-2,Res,1.15212e+07,Ohm,False,0,
+2026-11-29T00:06:22,1-2,Res,1.15768e+07,Ohm,False,300,"fwd, red on pin 1"
+2026-11-29T00:06:28,1-2,Cont,1.15768e+07,Ohm,False,0,"fwd, red on pin 1"
+2026-11-29T00:06:33,1-2,Diod,1e+09,V,True,0,"fwd, red on pin 1"
+2026-11-29T00:06:38,1-2,Cap,1e+09,F,False,0,"fwd, red on pin 1"
+2026-11-29T00:06:43,1-2,Vdc,1e+09,VDC,False,0,"fwd, red on pin 1"
+2026-11-29T00:07:02,1-2,Res,1.15371e+07,Ohm,False,1.15e+07,"fwd, red on pin 1"
+2026-11-29T00:07:09,1-2,Cont,1e+09,Ohm,True,9.98e+08,"fwd, red on pin 1"
+2026-11-29T00:07:16,1-2,Diod,1.14174,V,False,0.0221,"fwd, red on pin 1"
+2026-11-29T00:07:31,1-2,Cap,0,F,False,0,"fwd, red on pin 1"
+2026-11-29T00:07:38,1-2,Vdc,0.006,VDC,False,0,"fwd, red on pin 1"
+2026-11-29T00:08:26,1-2,Res,2.08944e+06,Ohm,False,71,"rev, red on pin 2"
+2026-11-29T00:08:33,1-2,Diod,0.658813,V,False,0.000345,"rev, red on pin 2"
+2026-11-29T00:19:11,1-2,Res,1.16225,Ohm,False,0,"fwd, red on pin 1"
+2026-11-29T00:19:18,1-2,Cont,1e+09,Ohm,True,0,"fwd, red on pin 1"
+2026-11-29T00:19:25,1-2,Diod,1.47437,V,False,0,"fwd, red on pin 1"
+2026-11-29T00:19:39,1-2,Cap,1.49408,F,False,0.000733,"fwd, red on pin 1"
+2026-11-29T00:19:46,1-2,Vdc,1.49501,VDC,False,0,"fwd, red on pin 1"
+2026-11-29T00:21:39,1-2,Cap,0,F,False,1,0,"fwd, red on pin 1"
+2026-11-29T00:21:50,1-2,Diod,0,V,False,1,0,"fwd, red on pin 1"
+2026-11-29T00:27:14,1-2,Diod,1.38007,V,False,2,1.44,rev, red on pin 2
+2026-11-29T00:03:23,1-3,Res,16157.4,Ohm,False,,0,assumed from 'ok'
+2026-11-29T00:32:45,1-4,Cap,0.00257299,F,False,2,0.00515,fwd, red on pin 1
+2026-11-29T00:36:03,1-5,Cap,3.77311e-11,F,False,3,3.78e-11,fwd, red on pin 1
+2026-11-29T00:38:57,1-6,Vdc,2.70691,VDC,False,2,0.0332,"fwd, red on pin 1"
+2026-11-29T00:39:10,1-6,Res,1e+09,Ohm,True,1,0,"fwd, red on pin 1"
+2026-11-29T00:39:18,1-6,Cont,66.6319,Ohm,False,1,0,"fwd, red on pin 1"
+2026-11-29T00:39:32,1-6,Diod,1e+09,V,True,1,0,"fwd, red on pin 1"
+2026-11-29T00:44:42,1-7,Cap,0,F,False,1,0,fwd, red on pin 1
+2026-11-29T09:17:22,6-2,Vdc,2.31044,VDC,False,1,0,"fwd, red on pin 6"
+2026-11-29T09:17:33,6-2,Res,1e+09,Ohm,True,1,0,"fwd, red on pin 6"
+2026-11-29T09:17:47,6-2,Cont,1e+09,Ohm,True,1,0,"fwd, red on pin 6"
+2026-11-29T09:18:04,6-2,Diod,1e+09,V,True,1,0,"fwd, red on pin 6"
+2026-11-29T09:18:25,6-2,Cap,0,F,False,1,0,"fwd, red on pin 6"
+2026-11-29T09:27:26,6-3,Vdc,2.67557,VDC,False,1,0,fwd, red on pin 6
+2026-11-29T09:27:40,6-3,Res,1e+09,Ohm,True,1,0,fwd, red on pin 6
+2026-11-29T09:27:54,6-3,Cont,1e+09,Ohm,True,1,0,fwd, red on pin 6
+2026-11-29T09:28:10,6-3,Diod,1e+09,V,True,1,0,fwd, red on pin 6
+2026-11-29T10:15:07,6-7,Res,6.46631e-06,Ohm,False,1,0,"rev, red on pin 7"
+2026-11-29T10:15:23,6-7,Diod,6.46631e-06,V,False,1,0,"rev, red on pin 7"
+2026-11-29T12:49:53,8-9,Cap,0,F,False,1,0,fwd, red on pin 8
+2026-11-29T16:54:45,4-3,Vdc,0.5334,VDC,False,8,0.237,"POWERED, red on pin 4, black on pin 3; settled value; trace in powered_4-3.csv"
+2026-11-29T16:56:17,4-3,Vdc,0.0005407,VDC,False,1,0,"POWERED, red on pin 4, black on pin 3; settled value; trace in powered_4-3.csv"

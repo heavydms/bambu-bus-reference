@@ -1,4 +1,4 @@
-bambu-bus-reference
+bambu-reference (formerly bambu-bus-reference; includes the former ams2-pro-teardown)
 Copyright (C) 2026 heavydms
 
 This repository is not affiliated with or endorsed by Bambu Lab.
@@ -7,9 +7,11 @@ Licensing
 ---------
 - Code: everything under firmware/ and tools/ is licensed under the GNU General Public
   License, version 3 (GPL-3.0). See LICENSE.
-- Documentation and figures: README.md, img/ and charts/ are licensed under the Creative
-  Commons Attribution 4.0 International License (CC BY 4.0). See LICENSE-docs.
-  Attribution: "bambu-bus-reference by heavydms", with a link to this repository.
+- Documentation, photos, figures and data: README.md, everything under bus/ (the reference,
+  img/ and charts/) and everything under ams2-pro/ (part notes, photos, figures, meter stills,
+  measurements.csv, photos.csv and the raw meter logs in ams2-pro/data/) are licensed under
+  the Creative Commons Attribution 4.0 International License (CC BY 4.0). See LICENSE-docs.
+  Attribution: "bambu-reference by heavydms", with a link to this repository.
 
 Third-party code
 ----------------
@@ -20,5 +22,10 @@ the AMCU-v2 firmware in Bambu-Research-Group/Bambu-Bus
 adapted to two UARTs as a transparent bridge, 16-bit long-frame lengths, change tracking,
 logging, the buffer tap and the sync marker.
 
-Protocol facts (baud rate, frame layout, CRC parameters, message types) are cited in
-README.md with their sources.
+The bench scripts in tools/ams2-pro/bench/ talk to RustyMeter
+(https://github.com/markusdd/rusty_meter) over its agent socket and to sigrok-cli as
+separate programs; no code from either project is included here.
+
+Facts taken from published sources (Bambu Lab Wiki, vendor datasheets, community projects)
+are cited where they are used, in bus/README.md section 12 and ams2-pro/README.md "Sources".
+Bambu Lab's own documents and photos are linked, not copied.

@@ -5,29 +5,25 @@ X2D + AMS 2 Pro as the measured case and notes on what applies to other models. 
 their own AMS-compatible hardware or bus tools.
 
 Based on the author's own captures and bench work (raw captures are not published because they contain
-device identifiers), plus the frame parser in [`firmware/bus_parse/bus_parse.ino`](firmware/bus_parse/bus_parse.ino).
+device identifiers), plus the frame parser in [`firmware/bus_parse/bus_parse.ino`](../firmware/bus_parse/bus_parse.ino).
 
-### Repository contents
+### Files for this part
 
 | Path | What it is |
 |---|---|
-| `README.md` | This reference |
-| `LICENSE`, `LICENSE-docs`, `NOTICE` | GPL-3.0 for code, CC BY 4.0 for docs and figures, third-party credit |
-| `img/` | Figures rendered from real logic-analyzer and log captures |
-| `charts/buffer_load_unload_2026-11-23.html` | Interactive buffer-duty chart (download and open in a browser) |
-| `firmware/bus_parse/bus_parse.ino` | ESP32-S3 (XIAO) transparent RS-485 bridge + live frame parser used for every capture here |
-| `tools/benchlog2.py` | Merges two bridge boards' USB logs into one timestamped log, with a shared marker channel |
-| `tools/rawcap_unoq.sh` | sigrok capture loop for an FX2 logic analyzer on a small Linux host (8 MS/s, `.sr` chunks) |
-| `tools/mkfigs.py` | Renders the figures from decoded captures |
-| `tools/build_page.py` | Builds a standalone HTML page from this README (needs pandoc) |
+| `bus/README.md` | This reference |
+| [`bus/img/`](img/) | Figures rendered from real logic-analyzer and log captures |
+| [`bus/charts/buffer_load_unload_2026-11-23.html`](charts/buffer_load_unload_2026-11-23.html) | Interactive buffer-duty chart (download and open in a browser) |
+| [`firmware/bus_parse/bus_parse.ino`](../firmware/bus_parse/bus_parse.ino) | ESP32-S3 (XIAO) transparent RS-485 bridge + live frame parser used for every capture here |
+| [`tools/bus/benchlog2.py`](../tools/bus/benchlog2.py) | Merges two bridge boards' USB logs into one timestamped log, with a shared marker channel |
+| [`tools/bus/rawcap_unoq.sh`](../tools/bus/rawcap_unoq.sh) | sigrok capture loop for an FX2 logic analyzer on a small Linux host (8 MS/s, `.sr` chunks) |
+| [`tools/bus/mkfigs.py`](../tools/bus/mkfigs.py) | Renders the figures from decoded captures |
+| [`tools/bus/build_page.py`](../tools/bus/build_page.py) | Builds a standalone HTML page from this file (needs pandoc) |
 
 Raw captures are not included: they contain the AMS's ASCII device ID and certificate bytes.
 
-**License.** Code (`firmware/`, `tools/`) is GPL-3.0 ([LICENSE](LICENSE)). This README, the figures and the
-chart (`README.md`, `img/`, `charts/`) are CC BY 4.0 ([LICENSE-docs](LICENSE-docs)): reuse them freely, crediting
-"bambu-bus-reference by heavydms" with a link here. The frame parser in `bus_parse.ino` is ported from
-[Bambu-Research-Group/Bambu-Bus](https://github.com/Bambu-Research-Group/Bambu-Bus) AMCU-v2 (GPL-3.0) and
-modified; see [NOTICE](NOTICE).
+The hardware side of the same AMS (parts, connectors, pinouts) is in [`ams2-pro/`](../ams2-pro/README.md).
+Licensing for the whole repository is in the [top-level README](../README.md#license) and [NOTICE](../NOTICE).
 
 ## 1. Disclaimer
 
@@ -62,7 +58,7 @@ Every claim carries a tag:
 - Both tags: we confirmed a published claim on our hardware.
 - **New**: not found in any published source in a targeted search on 2026-11-23 (Bambu wiki, GitHub
   including every Bambu-Bus issue, Bambu forum, Reddit). That is absence of evidence, not proof; corrections welcome.
-- Figures are rendered from real captures by [tools/figs/mkfigs.py](tools/mkfigs.py).
+- Figures are rendered from real captures by [`tools/bus/mkfigs.py`](../tools/bus/mkfigs.py).
 
 Link targets for the short source names are in [section 12](#12-sources).
 

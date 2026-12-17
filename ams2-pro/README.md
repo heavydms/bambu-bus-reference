@@ -31,8 +31,8 @@ Bambu's own [Published: [Bambu wiki, module intro][intro], [disassembly][disasm]
 | Feeder units (4) | One per slot, each with its own motor, gears and filament sensor. Pulls filament in when it's inserted and drives the active support shaft to rewind [Published: [feeder unit][feeder]] | Parts [03](parts/03-feeder-drive-gear.md), [04](parts/04-dc26-filament-sensor-board.md), [05](parts/05-feeder-board-9pin-pinout.md); feeder motor cable connector fully pinned out |
 | Internal hub | At the rear. Merges the four slots into one outlet. Four Hall sensors, a magnetic rotary encoder (the odometer) and a brushless 3520 motor with an extrusion wheel, which gives the second-stage drive to the printer and pulls filament back [Published: [internal hub][hub]] | To do |
 | Mainboard | Connects every functional component; 18 cables plug into it [Published: [mainboard][mainboard]] | To do |
-| Power board | At the rear. Takes DC power from the printer over the 4-pin or 6-pin Bambu bus cable, passes it to the mainboard, and does some communication switching [Published: [power board][power]]. The 6-pin bus port pinout is in [bus section 3.1](../bus/README.md#31-six-pin-port-pinout) | Bus port measured (see `bus/`); board itself to do |
-| Internal cabling | The cables that join the boards inside the AMS [Published: [cable pack][cables]] | Part [06](parts/06-internal-power-cable.md): internal power cable |
+| Power board | At the rear. Takes DC power from the printer over the 4-pin or 6-pin Bambu bus cable, passes it to the mainboard, and does some communication switching [Published: [power board][power]]. The 6-pin bus port pinout is in [bus section 3.1](../bus/README.md#31-six-pin-port-pinout) | Ports, header and main parts traced in [part 06](parts/06-internal-power-cable.md) |
+| Internal cabling | The cables that join the boards inside the AMS [Published: [cable pack][cables]] | Parts [06](parts/06-internal-power-cable.md) (power cable), [07](parts/07-internal-bus-cable.md) (bus cable) |
 | Drying | Two heating units (heater, fan and NTC sensor each; left serves slots 1 and 2, right serves 3 and 4), an air intake and a vent assembly, a humidity and temperature sensor, and desiccant. Up to 65 °C [Published: [heating unit][heat], [air intake and vent][air]] | To do |
 | RFID system | Two RFID coils that read the tags on Bambu filament spools [Published: [module intro][intro]] | To do (the tag data on the bus is in [bus section 6.5](../bus/README.md#65-0x0211-tray-record-151-byte-a-p-reply)) |
 | Housing | Main frame assembly, top lid, bottom cover unit and the lid's sealing ring [Published: [disassembly][disasm]] | To do |
@@ -61,7 +61,8 @@ for the note, the photo folder, the data folder and the CSV rows.
 
 | ID | Part | Photos | Data | Logged |
 |---|---|---|---|---|
-| 06 | [Internal power cable](parts/06-internal-power-cable.md) | 8, 1 figure | Connector part number, end-to-end pin map, wire spec (24 AWG UL 1007) | 2026-12-09 |
+| 06 | [Internal power cable](parts/06-internal-power-cable.md) | 21, 1 figure | Connector part number, pin map, wire spec, pin roles (two 24 V feeds), power board tracing (P30 MOSFET, R010 shunt, 358A) | 2026-12-09, 2026-12-16 |
+| 07 | [Internal bus cable](parts/07-internal-bus-cable.md) | 5 | 14-pin continuity map to the external bus, airflow and vent connectors | 2026-12-17 |
 
 ## Key findings
 
@@ -72,7 +73,9 @@ for the note, the photo folder, the data folder and the CSV rows.
 | Spool drive gears | Active shaft gear 30 T, OD 15.86, module 0.5; feeder gear 32 T, OD 16.44, module 0.5; feeder driven through a worm | [Measured: 2026-11-27] ([02](parts/02-active-support-shaft-assembly.md), [03](parts/03-feeder-drive-gear.md)) |
 | Spool support spacing | Sleeve slot to active shaft slot, 183.5 center to center (ruler read from photos, ±0.5) | [Measured: 2026-11-25] ([01](parts/01-driven-support-sleeve-assembly.md)) |
 | Support bearings | 8 × 3 × 4, a standard 693 | [Measured: 2026-11-25], size [Published: [NSK 693ZZ][nsk693]] |
-| Internal power cable | Molex Micro-Fit 3.0 43645-0400 both ends, straight-through so pins mirror (N ↔ 5 − N), 24 AWG UL 1007, tin terminals (43030-0007) | [Measured: 2026-12-09]; parts [Published: [Molex 43645][molex43645], [Octopart 43030-0007][oct7]] |
+| Two 24 V feeds | Bus pin 1 is hard-wired to the mainboard's 24 V; the DC jack reaches the mainboard on its own wire through a P30 MOSFET. The two bus ports share only ground, so the board relays the second port rather than paralleling it | [Measured: 2026-12-16] ([part 06](parts/06-internal-power-cable.md)) |
+| Bus straight through to the mainboard | RS-485 and buffer PWM pass from one external port to the mainboard on the 14-pin internal bus cable, with no transceiver on the power board | [Measured: 2026-12-16] ([part 07](parts/07-internal-bus-cable.md)) |
+| Internal power cable | Molex Micro-Fit 3.0 43645-0400 both ends, straight-through so pins mirror (1↔4, 2↔3), 24 AWG UL 1007, tin terminals (43030-0007) | [Measured: 2026-12-09]; parts [Published: [Molex 43645][molex43645], [Octopart 43030-0007][oct7]] |
 
 ## Provenance
 

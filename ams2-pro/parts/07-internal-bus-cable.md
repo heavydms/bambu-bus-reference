@@ -29,7 +29,7 @@ Continuity readings, unpowered, on the **right-hand** external 6-pin port as see
 
 - **The external bus passes straight through to the mainboard**: RS-485 on internal pins 4 and 5, buffer PWM on 1 and 2, with three ground pins (3, 6, 10). There's no transceiver or buffer on the power board for these lines. External bus pin 1 (24 V) is not on this cable; it reaches the mainboard on pin 4 of the power cable (part 06).
 - **The power board also routes the two small white 5-pin connectors** ("airflow" and "vent" in the bench notes are the same connectors; left and right as in the photos below, where the two sit side by side) through to the mainboard. Each one has two lines of its own on pins 1 and 2, ground on pin 3, its own line on pin 4, and a line shared with the other connector on pin 5. They probably go to the air intake and vent assembly. What each pin carries (supply, PWM, tach, a damper motor or a sensor) isn't measured yet.
-- Only one external 6-pin port is on this cable, which matches the earlier finding that the two ports share only ground. The mainboard must relay the bus to the other port by its own route.
+- The two external 6-pin ports are wired pin for pin on the power board ([part 06](06-internal-power-cable.md)), so the external-bus mapping above holds for either port.
 
 ## Photos
 

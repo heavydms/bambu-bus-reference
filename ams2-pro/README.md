@@ -73,7 +73,7 @@ for the note, the photo folder, the data folder and the CSV rows.
 | Spool drive gears | Active shaft gear 30 T, OD 15.86, module 0.5; feeder gear 32 T, OD 16.44, module 0.5; feeder driven through a worm | [Measured: 2026-11-27] ([02](parts/02-active-support-shaft-assembly.md), [03](parts/03-feeder-drive-gear.md)) |
 | Spool support spacing | Sleeve slot to active shaft slot, 183.5 center to center (ruler read from photos, ±0.5) | [Measured: 2026-11-25] ([01](parts/01-driven-support-sleeve-assembly.md)) |
 | Support bearings | 8 × 3 × 4, a standard 693 | [Measured: 2026-11-25], size [Published: [NSK 693ZZ][nsk693]] |
-| Two 24 V feeds | Bus pin 1 is hard-wired to the mainboard's 24 V; the DC jack reaches the mainboard on its own wire through a P30 MOSFET. The two bus ports share only ground, so the board relays the second port rather than paralleling it | [Measured: 2026-12-16] ([part 06](parts/06-internal-power-cable.md)) |
+| Two 24 V feeds | Bus pin 1 is hard-wired to the mainboard's 24 V; the DC jack reaches the mainboard on its own wire through a P30 MOSFET. The two external bus ports are wired pin for pin | [Measured: 2026-12-16] ([part 06](parts/06-internal-power-cable.md)) |
 | Bus straight through to the mainboard | RS-485 and buffer PWM pass from one external port to the mainboard on the 14-pin internal bus cable, with no transceiver on the power board | [Measured: 2026-12-16] ([part 07](parts/07-internal-bus-cable.md)) |
 | Internal power cable | Molex Micro-Fit 3.0 43645-0400 both ends, straight-through so pins mirror (1↔4, 2↔3), 24 AWG UL 1007, tin terminals (43030-0007) | [Measured: 2026-12-09]; parts [Published: [Molex 43645][molex43645], [Octopart 43030-0007][oct7]] |
 

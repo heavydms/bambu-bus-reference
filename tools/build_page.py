@@ -104,7 +104,7 @@ footer {{ max-width: 1180px; margin: 0 auto; padding-block: 1.5rem 3rem; border-
   <div class="eyebrow">Unofficial · reverse-engineered · X2D + AMS 2 Pro</div>
   <h1>Bambu Bus Reference</h1>
   <p class="lede">Everything we could find or measure about how a Bambu Lab printer talks to its AMS: the wire, the frames, every message type we saw, the sequences behind load, unload, auth and firmware updates, and the buffer signal on pins 5/6. Each claim says where it came from.</p>
-  <div class="wire"><span>RS-485 · 1,228,800 baud · 8E1</span><span>frame start 0x3D</span><span>CRC8 0x39 / 0x66</span><span>CRC16 0x1021 / 0x913D</span><span>buffer: 10 kHz PWM, pins 5/6</span></div>
+  <div class="wire"><span>RS-485 · 1,250,000 baud · 8E1</span><span>frame start 0x3D</span><span>CRC8 0x39 / 0x66</span><span>CRC16 0x1021 / 0x913D</span><span>buffer: 10 kHz PWM, pins 5/6</span></div>
 </header>
 <div class="layout">
   <nav class="toc" aria-label="Contents"><h2>Contents</h2><ol>

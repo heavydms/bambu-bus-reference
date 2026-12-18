@@ -10,7 +10,7 @@
 # Channel map (two-S3 bench, both analyzers identical): CH7 = Module A RX (RO), CH4 = Module B RX (RO).
 #   usage: rawcap_unoq.sh <port-path e.g. 1-1.3.3> <outdir> [chunks (0=forever)] [seconds-per-chunk] [samplerate]
 # decode a chunk later (Uno Q or Mac):
-#   sigrok-cli -i chunk.sr -P uart:rx=D7:baudrate=1228800:parity=even -P uart:rx=D4:baudrate=1228800:parity=even -A uart=rx-data
+#   sigrok-cli -i chunk.sr -P uart:rx=D7:baudrate=1250000:parity=even -P uart:rx=D4:baudrate=1250000:parity=even -A uart=rx-data
 PORT=$1; OUT=$2; N=${3:-0}; SECS=${4:-20}; SR=${5:-8m}
 mkdir -p "$OUT"
 resolve() { local d=/sys/bus/usb/devices/$PORT; [ -f $d/busnum ] && echo "$(cat $d/busnum).$(cat $d/devnum)"; }

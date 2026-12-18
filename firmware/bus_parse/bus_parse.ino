@@ -25,7 +25,7 @@
 #include "esp_timer.h"
 
 // ---------- Config (must match docs/interposer.md) ----------
-#define BUS_BAUD   1228800        // 8E1; try 1250000 if CRC errors
+#define BUS_BAUD   1250000        // 8E1; measured bit time 800 ns (1228800 also decodes, within UART tolerance)
 #define RX_BUF     4096
 #define CHUNK      1024
 #define FRAME_MAX  1536   // long-header length is 16-bit; AMS firmware-update chunks are 457 B (type 0x0106), maybe more

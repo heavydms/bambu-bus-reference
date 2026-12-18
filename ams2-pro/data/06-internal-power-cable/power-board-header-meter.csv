@@ -1,0 +1,35 @@
+date,board,state,mode,red_pin,black_pin,reading,unit,notes
+2026-12-16,power board,powered,DC volts,4,3,23.86,V,
+2026-12-16,power board,powered,DC volts,4,2,23.86,V,
+2026-12-16,power board,powered,DC volts,4,1,23.86,V,
+2026-12-16,power board,powered,DC volts,3,2,0,V,
+2026-12-16,power board,powered,DC volts,3,1,1.40,V,
+2026-12-16,power board,powered,DC volts,2,1,1.30,V,
+2026-12-16,power board,off; external bus cable unplugged,ohms,4,3,OL,,
+2026-12-16,power board,off; external bus cable unplugged,ohms,4,2,OL,,
+2026-12-16,power board,off; external bus cable unplugged,ohms,4,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,ohms,3,4,OL,,
+2026-12-16,power board,off; external bus cable unplugged,ohms,3,2,20,ohm,
+2026-12-16,power board,off; external bus cable unplugged,ohms,3,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,ohms,2,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,continuity,4,3,OL,,
+2026-12-16,power board,off; external bus cable unplugged,continuity,4,2,OL,,
+2026-12-16,power board,off; external bus cable unplugged,continuity,4,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,continuity,3,2,40-130,ohm,reading swung back and forth
+2026-12-16,power board,off; external bus cable unplugged,continuity,2,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,diode,4,3,OL,,
+2026-12-16,power board,off; external bus cable unplugged,diode,4,2,OL,,
+2026-12-16,power board,off; external bus cable unplugged,diode,4,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,diode,3,4,OL,,
+2026-12-16,power board,off; external bus cable unplugged,diode,3,2,0.05,V,
+2026-12-16,power board,off; external bus cable unplugged,diode,3,1,OL,,
+2026-12-16,power board,off; external bus cable unplugged,diode,2,1,OL,,
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,1,2,-29.74,V,"Logged as reported (""pin 1 gnd, pin 2 29.74 V""); lead placement inferred, pin 1 floating"
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,1,DC jack sleeve,-0.031,V,run A: black on sleeve
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,2,DC jack sleeve,0.001,V,run A
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,3,DC jack sleeve,0.001,V,run A
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,4,DC jack sleeve,23.86,V,run A
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,DC jack sleeve,1,29.83,V,run B: red on sleeve
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,DC jack sleeve,2,0.0002,V,run B
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,DC jack sleeve,3,0.0002,V,run B
+2026-12-16,power board,powered from printer bus only (no DC adapter),DC volts,DC jack sleeve,4,-23.84,V,run B

@@ -1,0 +1,28 @@
+date,state,mode,internal_pin,bus_port_pin,reading,unit,notes
+2026-12-16,power off,ohms,3,2,32,ohm,
+2026-12-16,power off,ohms,3,3,8.25,Mohm,"Recorded as ""8.25m ohms""; megohms, confirmed"
+2026-12-16,power off,ohms,3,5,8.25,Mohm,megohms
+2026-12-16,power off,ohms,3,6,8.23,Mohm,megohms
+2026-12-16,power off,ohms,2,3,8.24,Mohm,megohms
+2026-12-16,power off,ohms,2,5,8.23,Mohm,megohms
+2026-12-16,power off,ohms,2,6,8.23,Mohm,megohms
+2026-12-16,power off,ohms,1,2,3.43,Mohm,megohms
+2026-12-16,power off,ohms,1,4,20.17,Mohm,megohms
+2026-12-16,power off,ohms,1,5,20.20,Mohm,megohms
+2026-12-16,power off,ohms,1,6,20.20,Mohm,megohms
+2026-12-16,power off,continuity,4,1,2.27,ohm,
+2026-12-16,power off,continuity,3,2,29.86,ohm,
+2026-12-16,power off,continuity,2,2,7.51,ohm,
+2026-12-16,power off,diode,4,1,0.0054,V,
+2026-12-16,power off,diode,3,2,0.0542,V,
+2026-12-16,power off,diode,2,2,0.0127,V,
+2026-12-16,power off,diode,2,4,0.7440,V,
+2026-12-16,power off,diode,2,5,0.7430,V,
+2026-12-16,power off,diode,2,6,0.7431,V,
+2026-12-16,power off,ohms,barrel jack center,internal pin 4 (not a bus pin),OL,,"Bus-port column holds the barrel jack here; no direct path from the DC jack to the +24 V rail"
+2026-12-16,power off,diode,P30 bottom pad 1,DC jack center,1.3 to 0.05 unstable,V,"Reading drifted down and bounced; capacitive, consistent with a MOSFET gate"
+2026-12-16,power off,diode,P30 bottom pad 2,DC jack center,0.0055,V,
+2026-12-16,power off,diode,P30 bottom pad 3,DC jack center,0.01,V,
+2026-12-16,power off,diode,P30 bottom pad 4,DC jack center,0.0055,V,
+2026-12-16,power off,diode,P30 top tab,DC jack center,OL,,
+2026-12-16,power off,continuity,P30 top tab (all top pads),internal pin 1,beep,,"Tab does not beep to internal pin 4"

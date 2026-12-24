@@ -69,8 +69,8 @@ Link targets for the short source names are in [section 12](#12-sources).
 | Item | Value | Provenance |
 |---|---|---|
 | Physical layer | RS-485, half-duplex, one differential pair (cable pins 3/4) | [Published: [Bambu-Bus][bb], [Dr Terrible][drt]] [Measured: 2026-11-20] |
-| Baud / format | **1,228,800 baud, 8E1** (even parity). Bit time 0.814 us | [Published: [Bambu-Bus][bb]] [Measured: 2026-11-20] |
-| Alternative baud | 1,250,000 decoded cleanly on one FT232 rig where 1,228,800 gave CRC errors | [Published: [Bambu-Bus issue #12][bb]] |
+| Baud / format | **1,250,000 baud, 8E1** (even parity, 1 stop bit, LSB first). Bit time 0.800 us | [Measured: 2026-12-18, edge timing and oscilloscope, see below] |
+| Earlier figure | 1,228,800 baud (bit time 0.814 us) is the published figure and the one this reference first used. It is 1.7 % slow, which a UART tolerates, so it decodes; bit timing rules it out. One FT232 rig decoded 1,250,000 cleanly where 1,228,800 gave CRC errors | [Published: [Bambu-Bus][bb], [Bambu-Bus issue #12][bb]] |
 | Frame start | `0x3D` | [Published: [Bambu-Bus][bb]] [Measured: 2026-11-20] |
 | Headers | Short (byte 1 bit 7 set, 1-byte length) and long (bit 7 clear, 16-bit LE length) | [Published: [Bambu-Bus][bb]] [Measured: 2026-11-21] |
 | Frame CRC | CRC16, poly 0x1021, init 0x913D, no reflection, no xorout, stored little-endian | [Published: [Bambu-Bus][bb]] [Measured: 2026-11-20] |
@@ -85,6 +85,17 @@ Link targets for the short source names are in [section 12](#12-sources).
 | Buffer signal | Cable pins 5/6: **complementary 10 kHz PWM, duty = filament buffer position**, not RS-485 | [Measured: 2026-11-21, 2026-11-23] **New** |
 | Auth | 0x040D (certificate) and 0x040E (signed random challenge); enforced on X2D >= 01.01.00.00 | [Published: [BMCU locks doc][locks], [BMCU #80][i80]] [Measured: 2026-11-20] |
 | Power | AMS 2 Pro runs from its own 24 V adapter; the printer powers the AMS over pin 1 on X1/P1 | [Published: [Bambu wiki power][wikipwr]] [Measured: 2026-11-20] |
+
+**Baud measurement (2026-12-18).** Two independent clocks, on the receiver output of a listen-only MAX3485 tap:
+
+- ESP32-S3 RMT edge capture (12.5 ns ticks, 20 s): all 192,034 pulse widths are whole multiples of 800.0 ns
+  (mean fit error 0.003 bit); 10-bit runs have a median of exactly 8.000 us. Start, even-parity and stop bits
+  were correct on all 21,592 bytes of complete frames, and every frame passed both CRCs.
+- Oscilloscope, A minus B at 125 MSa/s (15 screens, 240 bit periods): 799.6 +/- 2.3 ns per bit (about 95 %);
+  one 10-bit run measured 7,998.6 ns, where 1,228,800 baud would give 8,138 ns.
+- The line idles high at the receiver output with A above B, as RS-485 idle should be.
+
+Set receivers to 1,250,000. 1,228,800 also works because it is inside UART tolerance, but it is not the bus rate.
 
 ---
 
@@ -836,7 +847,7 @@ Stated as observed and published. This document gives no way around any of it.
 - **Cut pins 3/4 only.** Pins 1 (24 V), 2 (GND), 5 and 6 pass straight through (24 V can be left open with an
   externally powered AMS 2 Pro; keep it off the breadboard). GND is the shared reference.
 - **Two 3.3 V half-duplex RS-485 transceivers** with a DE/RE pin, one per segment, on two UARTs of one MCU
-  (ESP32-S3 / XIAO ESP32-S3), 1,228,800 8E1. MAX3485 boards passed a 60 s loopback soak at full bus speed
+  (ESP32-S3 / XIAO ESP32-S3), 1,250,000 8E1 (the bridge was first built at 1,228,800, which also works within UART tolerance). MAX3485 boards passed a 60 s loopback soak at full bus speed
   (1187-1188 of 1187-1188 frames, 0 fails). THVD1450DR and TP75176E-SR are the published alternatives.
 - **Frame-gated forwarder:** forward only bytes inside a `0x3D` frame; raise DE at the start byte, hold it
   for the header's length, drop it after the UART has sent the last byte; drop bytes between frames; cut off a
@@ -929,7 +940,7 @@ match these captures [Measured: 2026-11-21]:
 | AMS units at 0x0700-0x0703, assigned dynamically | Only 0x0007 seen; AMS #2 answers through #1 |
 | RSA signature in tag sectors 10-13 | The RFID-Tag-Guide says sectors 10-15 [Published: [RFID-Tag-Guide][rfid]] |
 
-Points where it matches: 1,228,800 8E1 and the CRC parameters; hub Hall sensors, BLDC assist and odometer;
+Points where it matches: 8E1 and the CRC parameters (its 1,228,800 baud is 1.7 % below the measured 1,250,000 and decodes within UART tolerance); hub Hall sensors, BLDC assist and odometer;
 the X2D lockout from 01.01.00.00 (its "hardware secure element" is unsourced).
 
 ---

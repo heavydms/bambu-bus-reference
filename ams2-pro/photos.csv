@@ -107,3 +107,9 @@ power-board-bus-2,07-internal-bus-cable,2026-12-17,photos/07-internal-bus-cable/
 power-board-bus-3,07-internal-bus-cable,2026-12-17,photos/07-internal-bus-cable/power-board-bus-3.jpg,Power board views used for the internal bus cable continuity map.,
 power-board-bus-4,07-internal-bus-cable,2026-12-17,photos/07-internal-bus-cable/power-board-bus-4.jpg,Power board views used for the internal bus cable continuity map.,
 power-board-bus-5,07-internal-bus-cable,2026-12-17,photos/07-internal-bus-cable/power-board-bus-5.jpg,Power board views used for the internal bus cable continuity map.,
+fm17580-rfid-reader,08-mainboard-rfid,2026-12-18,photos/08-mainboard-rfid/fm17580-rfid-reader.jpg,"Mainboard close-up: FM17580 / 09B06J1G, the RFID reader. Pin 1 dot at the top left.",
+hr8833-motor-driver,08-mainboard-rfid,2026-12-18,photos/08-mainboard-rfid/hr8833-motor-driver.jpg,"Mainboard close-up: 16-pin TSSOP marked HR8833MTE / K12M40, a dual H-bridge motor driver.",
+hr8833-near-485-header,08-mainboard-rfid,2026-12-18,photos/08-mainboard-rfid/hr8833-near-485-header.jpg,"Second HR8833MTE beside a TP75176E, above the header silkscreened 485; unpopulated round footprint at the top.",
+hr8833-motor-driver-2,08-mainboard-rfid,2026-12-18,,Closer shot of the same HR8833MTE as hr8833-near-485-header.,not published: duplicate view
+rs485-transceivers-sa6288,08-mainboard-rfid,2026-12-18,photos/08-mainboard-rfid/rs485-transceivers-sa6288.jpg,Two 3PEAK TP75176E RS-485 transceivers beside a TSSOP marked SA6288 / 6133.,
+antenna-pads,08-mainboard-rfid,2026-12-18,,Gold pads and traces on the mainboard.,not published: which pads belong to the antenna is not confirmed

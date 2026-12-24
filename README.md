@@ -11,7 +11,7 @@ AMS-compatible hardware, bus tools or repairs.
 | Section | What it covers | Start here |
 |---|---|---|
 | **Bus protocol** | The RS-485 bus between printer and AMS: 6-pin port pinout, levels, framing and CRCs, addresses, message types, load/unload/boot sequences, the buffer PWM on pins 5/6, authentication (that it exists, not how to defeat it), a bench bridge, open questions | [`bus/README.md`](bus/README.md) |
-| **AMS 2 Pro hardware** | Part-by-part teardown: support shafts, feeder gear train, feeder motor cable pinout (powered), filament sensor, slot LED, internal power cable; measurements, photos, raw meter logs | [`ams2-pro/README.md`](ams2-pro/README.md) |
+| **AMS 2 Pro hardware** | Part-by-part teardown: support shafts, feeder gear train, feeder motor cable pinout (powered), filament sensor, slot LED, internal power and bus cables, mainboard chips, RFID reader and antenna; measurements, photos, raw meter logs | [`ams2-pro/README.md`](ams2-pro/README.md) |
 | **Firmware** | ESP32-S3 transparent RS-485 bridge and live frame parser used for every bus capture | [`firmware/bus_parse/`](firmware/bus_parse/bus_parse.ino) |
 | **Tools** | Capture, logging and figure scripts, split by section | [`tools/`](#tools) |
 
@@ -90,6 +90,7 @@ Run it before every push.
 | [`tools/bus/build_page.py`](tools/bus/build_page.py) | Builds a standalone HTML page from `bus/README.md` (needs pandoc) |
 | [`tools/ams2-pro/mkfigs_teardown.py`](tools/ams2-pro/mkfigs_teardown.py) | Renders the feeder connector figures (needs numpy and matplotlib) |
 | [`tools/ams2-pro/mkfig_power_cable.py`](tools/ams2-pro/mkfig_power_cable.py) | Renders the internal power cable pin map |
+| [`tools/ams2-pro/mkfig_fm17580_pins.py`](tools/ams2-pro/mkfig_fm17580_pins.py) | Labels the RFID reader's pins on the board photo |
 | [`tools/ams2-pro/bench/`](tools/ams2-pro/bench/) | Meter (OWON XDM1041 via RustyMeter's agent socket) sweeps and recorders, analyzer channel check |
 | [`tools/check_publish.py`](tools/check_publish.py) | Pre-publish privacy scan |
 

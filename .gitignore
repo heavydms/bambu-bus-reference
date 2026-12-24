@@ -1,8 +1,11 @@
+*.bin
+*.log
+*.sr
+*.vcd
 .DS_Store
 __pycache__/
-*.sr
-*.bin
-map.log
+build/
 cmd.txt
 firmware/**/secrets.h
-build/
+map.log
+.publish-denylist
